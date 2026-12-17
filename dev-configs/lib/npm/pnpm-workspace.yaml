@@ -6,6 +6,7 @@ allowBuilds:
   unrs-resolver: true
 overrides:
   js-yaml@<4.2.0: ^4.2.0
+  minimatch@>=7.0.0 <11.0.8: ^11.0.8
   uuid@<11.1.1: ^11.1.1
 allowedDeprecatedVersions:
   glob: 7.2.3 || 10.5.0
