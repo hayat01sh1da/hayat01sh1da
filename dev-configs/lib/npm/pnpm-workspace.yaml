@@ -1,0 +1,34 @@
+allowBuilds:
+  '@parcel/watcher': true
+  core-js: true
+  core-js-pure: true
+  esbuild: true
+  unrs-resolver: true
+overrides:
+  glob@>=9.0.0 <14.0.6: ^14.0.6
+  gulp-typescript>vinyl: ^3.0.1
+  gulp-typescript>vinyl-fs: ^4.0.2
+  js-yaml@<4.2.0: ^4.2.0
+  jsdom@<27.4.0: ^27.4.0
+  minimatch@>=7.0.0 <11.0.8: ^11.0.8
+  uuid@<11.1.1: ^11.1.1
+minimumReleaseAgeExclude:
+  - postcss@8.5.20
+peerDependencyRules:
+  allowedVersions:
+    '@babel/plugin-syntax-async-generators>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-bigint>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-class-properties>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-class-static-block>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-import-attributes>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-import-meta>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-json-strings>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-logical-assignment-operators>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-nullish-coalescing-operator>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-numeric-separator>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-object-rest-spread>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-optional-catch-binding>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-optional-chaining>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-private-property-in-object>@babel/core': ^8.0.0
+    '@babel/plugin-syntax-top-level-await>@babel/core': ^8.0.0
+    eslint-plugin-react>eslint: ^10.0.0
